@@ -154,7 +154,7 @@ h1, h2 {
 
 h1 {
   font-size: clamp(2.9rem, 6.9vw, 6rem);
-  letter-spacing: -.065em;
+  letter-spacing: -.052em;
 }
 
 .role {
